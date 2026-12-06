@@ -134,8 +134,8 @@ importers:
         specifier: ^2.8.0
         version: 2.8.0
       maplair:
-        specifier: ^4.8.0
-        version: 4.8.0
+        specifier: ^4.9.0
+        version: 4.9.0
       oidc-client-ts:
         specifier: ^3.5.0
         version: 3.5.0
@@ -1093,8 +1093,8 @@ packages:
   magic-string@1.4.5:
     resolution: {integrity: sha512-oLLC2+YvQUfAa+vxoufE/yc1icb87M9iXIRqAoR/2EhE/8cb3SF/+Gi0c2By1B+5Vz2e2vQtUvHiu1+63Znh+w==}
 
-  maplair@4.8.0:
-    resolution: {integrity: sha512-znm8mp3gMmC7qLNBpGKwNKLZLUFySY1Y/WEX2+aWk1anU56eMHs+Utr4QSBg/3LTf9cjI4STZkkbFlJ/pkgmxQ==}
+  maplair@4.9.0:
+    resolution: {integrity: sha512-kJO9CScKWMtQ2xeUjghegmrfFDUtalM1yJvbG3kMISyinEpSYiYQsw1b0w5Tz67LGnvuoCged/lR35dC8R9xoQ==}
 
   mrmime@2.0.1:
     resolution: {integrity: sha512-Y3wQdFg2Va6etvQ5I82yUhGdsKrcYox6p7FfL1LbK2J4V01F9TGlepTIhnK24t7koZibmg82KGglhA1XK5IsLQ==}
@@ -2053,7 +2053,7 @@ snapshots:
     dependencies:
       '@jridgewell/sourcemap-codec': 1.6.0
 
-  maplair@4.8.0:
+  maplair@4.9.0:
     dependencies:
       '@types/geojson': 7946.0.16
 
