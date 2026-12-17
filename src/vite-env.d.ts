@@ -19,3 +19,10 @@ interface ImportMetaEnv {
   /** committer date (YYYY-MM-DD) of the last commit at build time */
   readonly VITE_COMMIT_DATE?: string;
 }
+
+/** tsrs can't read SFCs: .vue imports are typed loosely, not checked */
+declare module "*.vue" {
+  import type { DefineComponent } from "vue";
+  const component: DefineComponent;
+  export default component;
+}

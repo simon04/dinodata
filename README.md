@@ -124,7 +124,7 @@ A second mode at `#osm` edits the tags of OpenStreetMap nodes, ways and relation
 ```sh
 pnpm install   # also installs the Git pre-commit hook (vp config)
 pnpm dev       # development server with hot reload
-pnpm build     # type-check (vue-tsc) and build to dist/
+pnpm build     # type-check (tsrs, .ts only) and build to dist/
 pnpm preview   # serve the production build from dist/
 pnpm test      # unit tests (Vitest, happy-dom); also run in CI
 pnpm vp check  # format, lint and type checks
