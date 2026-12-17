@@ -7,7 +7,7 @@
   "scripts": {
     "prepare": "vp config",
     "dev": "vp dev",
-    "build": "tsrs -b --fast && vp build",
+    "build": "tsrs -b --fast --runExternalCode && vp build",
     "preview": "vp preview",
     "test": "vp test",
     "start": "node server.js"
@@ -24,8 +24,9 @@
   "devDependencies": {
     "@types/node": "^26.6.12",
     "@vitejs/plugin-vue": "^6.1.1",
+    "@vue/content-mapper": "4.0.0-alpha.13",
     "happy-dom": "^21.0.4",
-    "tsrs": "7.1.0-rc.5",
+    "typescript": "npm:tsrs@7.1.0-rc.5",
     "vite": "catalog:",
     "vite-plus": "catalog:"
   },

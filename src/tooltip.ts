@@ -23,7 +23,7 @@ const HOVER_DELAY = 500;
  * every tooltip eagerly, each with a DOM node and floating-ui `autoUpdate`
  * (scroll/resize listeners), which adds up to thousands for large items.
  */
-export const lazyTooltip: ObjectDirective<Element, string> = {
+export const lazyTooltip: ObjectDirective<Element, string | undefined> = {
   mounted(el, binding) {
     el.tooltipText = binding.value;
     const create = () => {
@@ -65,7 +65,7 @@ export const lazyTooltip: ObjectDirective<Element, string> = {
   },
   updated(el, binding) {
     el.tooltipText = binding.value;
-    el.tooltip?.updateWithOptions({ textContent: binding.value });
+    el.tooltip?.updateWithOptions({ textContent: binding.value ?? "" });
   },
   beforeUnmount(el) {
     clearTimeout(el.tooltipTimer);
@@ -74,3 +74,10 @@ export const lazyTooltip: ObjectDirective<Element, string> = {
     el.tooltip?.remove();
   },
 };
+
+declare module "vue" {
+  interface GlobalDirectives {
+    /** registered as `v-tooltip` in main.ts */
+    vTooltip: typeof lazyTooltip;
+  }
+}

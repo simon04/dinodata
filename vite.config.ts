@@ -16,6 +16,8 @@ const [commitHash = "", commitDate = ""] = gitVersion().split(" ");
 // exposed as import.meta.env.VITE_*, unless already set in the environment
 process.env.VITE_COMMIT_HASH ??= commitHash;
 process.env.VITE_COMMIT_DATE ??= commitDate;
+// type-aware lint (tsrs-lint) runs the Vue content mapper of tsconfig.app.json
+process.env.TSRS_LINT_RUN_EXTERNAL_CODE ??= "1";
 
 // https://viteplus.dev/config/
 export default defineConfig({
